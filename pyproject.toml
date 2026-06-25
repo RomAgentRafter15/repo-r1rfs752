@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-r1rfs752"
+version = "0.1.0"
+description = "A multi-module Python utility library"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["src/*/__init__.py"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 0
